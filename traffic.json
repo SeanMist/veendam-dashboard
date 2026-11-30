@@ -11,8 +11,16 @@
   ],
   "N33": [
     {
-      "titel": "Geen actuele meldingen",
-      "locatie": ""
+      "titel": "Wegwerkzaamheden",
+      "locatie": "Tussen Industriegebied Appingedam en Delfzijl."
+    },
+    {
+      "titel": "Wegwerkzaamheden",
+      "locatie": "Tussen Delfzijl en Industriegebied Delfzijl."
+    },
+    {
+      "titel": "Onderhoudswerkzaamheden aan brug",
+      "locatie": "Tussen Industriegebied Appingedam en Appingedam."
     }
   ]
 }
