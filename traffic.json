@@ -2,29 +2,17 @@
   "A7": [
     {
       "titel": "Wegwerkzaamheden",
-      "locatie": "Tussen de brug over de Lorentzsluis en Kornwerderzand (14a)."
+      "locatie": "Tussen Kornwerderzand (14a) en de brug over de Lorentzsluis."
     },
     {
       "titel": "Wegwerkzaamheden",
-      "locatie": "Tussen Kornwerderzand (14a) en de brug over de Lorentzsluis."
+      "locatie": "Tussen de brug over de Lorentzsluis en Kornwerderzand (14a)."
     }
   ],
   "N33": [
     {
-      "titel": "Asfalteringswerkzaamheden",
-      "locatie": "Tussen knooppunt Zuidbroek en Industriegebied Delfzijl."
-    },
-    {
-      "titel": "Asfalteringswerkzaamheden",
-      "locatie": "Tussen Industriegebied Delfzijl en knooppunt Zuidbroek."
-    },
-    {
-      "titel": "Rijbaan afgesloten",
-      "locatie": "Tussen knooppunt Zuidbroek en Industriegebied Delfzijl."
-    },
-    {
-      "titel": "Rijbaan afgesloten",
-      "locatie": "Tussen Industriegebied Appingedam en knooppunt Zuidbroek."
+      "titel": "Geen actuele meldingen",
+      "locatie": ""
     }
   ]
 }
