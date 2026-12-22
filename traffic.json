@@ -2,19 +2,19 @@
   "A7": [
     {
       "titel": "Wegwerkzaamheden",
-      "locatie": "Tussen de brug over de Lorentzsluis en Kornwerderzand (14a)."
-    },
-    {
-      "titel": "Wegwerkzaamheden",
       "locatie": "Tussen Kornwerderzand (14a) en de brug over de Lorentzsluis."
     },
     {
-      "titel": "Rijbaan afgesloten",
-      "locatie": "Tussen Bolsward-Oost (18) en Bolsward (17)."
+      "titel": "Wegwerkzaamheden",
+      "locatie": "Tussen de brug over de Lorentzsluis en Kornwerderzand (14a)."
     },
     {
       "titel": "Omleiding ingesteld",
       "locatie": "Ter hoogte van knooppunt Joure."
+    },
+    {
+      "titel": "Rijbaan afgesloten",
+      "locatie": "Tussen Bolsward-Oost (18) en Bolsward (17)."
     }
   ],
   "N33": [
